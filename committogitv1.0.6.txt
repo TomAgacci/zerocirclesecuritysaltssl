@@ -1,0 +1,12 @@
+git add install.sh
+git add install-dependencies.sh
+git add zero-circle-tls.conf
+git add SHA256SUMS
+git add SHA256SUMS.sig
+
+git commit -m "Zero Circle Security v1.0.6 integrated installer"
+
+git tag -a v1.0.6 -m "ZCS and ZCT hardened installer"
+
+git push
+git push origin v1.0.6
