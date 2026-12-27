@@ -1,0 +1,7 @@
+bash -n recovery-lock-v1.0.18.sh
+bash -n test-lock-v1.0.18.sh
+
+bash test-lock-v1.0.18.sh
+
+expectedoutput
+Expected regression output:
