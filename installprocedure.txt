@@ -1,0 +1,20 @@
+sudo bash install-dependencies.sh
+
+bash -n install.sh
+bash -n install-dependencies.sh
+
+shellcheck install.sh
+shellcheck install-dependencies.sh
+
+# Stage reviewed files in a root-owned directory.
+
+sudo install -d -m 700 /opt/zero-circle
+
+sudo install -m 700 install.sh \
+    /opt/zero-circle/install.sh
+
+sudo install -m 600 zero-circle-tls.conf \
+    /opt/zero-circle/zero-circle-tls.conf
+
+sudo sha256sum \
+    /opt/zero-circle/zero-circle-tls.conf
