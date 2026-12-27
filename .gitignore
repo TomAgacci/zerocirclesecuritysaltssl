@@ -1,0 +1,43 @@
+# Zero Circle Security
+# Copyright (C) 2026 Maximillian C Smith
+
+# Password databases
+.htpasswd
+.htpasswd.*
+*.htpasswd
+passwords.txt
+passwords.db
+
+# Certificates and private keys
+*.key
+*.pem
+*.crt
+*.csr
+*.p12
+*.pfx
+
+# Secret directories
+private/
+secrets/
+certificates/
+credentials/
+
+# Environment variables
+.env
+.env.*
+
+# Generated files
+*.log
+*.tmp
+*.bak
+*.salt
+*.hash
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Operating systems
+.DS_Store
+Thumbs.db
