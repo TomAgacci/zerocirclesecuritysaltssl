@@ -1,0 +1,9 @@
+sudo a2enmod ssl
+sudo a2enmod headers
+sudo a2enmod alias
+sudo a2enmod auth_basic
+sudo a2enmod authn_core
+sudo a2enmod authn_file
+sudo a2enmod authz_core
+sudo a2enmod authz_user
+sudo a2enmod log_config
