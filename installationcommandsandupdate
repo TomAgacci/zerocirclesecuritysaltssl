@@ -1,0 +1,9 @@
+chmod +x install.sh
+
+sudo bash install.sh
+
+git add install.sh zero-circle-tls.conf
+
+git commit -m "Fix ZCS and ZCT Apache installer v1.0.1"
+
+git push
