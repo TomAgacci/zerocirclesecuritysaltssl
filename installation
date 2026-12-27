@@ -1,0 +1,18 @@
+sudo bash install-dependencies.sh
+
+bash -n install.sh
+shellcheck install.sh
+
+sudo install -d -m 700 /opt/zero-circle
+
+sudo install -m 700 \
+    install.sh \
+    /opt/zero-circle/install.sh
+
+sudo install -m 600 \
+    zero-circle-tls.conf \
+    SHA256SUMS \
+    SHA256SUMS.sig \
+    /opt/zero-circle/
+
+sudo /opt/zero-circle/install.sh
