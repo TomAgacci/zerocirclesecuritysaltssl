@@ -1,0 +1,8 @@
+sudo install -d -m 700 /etc/zero-circle
+
+gpg --export YOUR_SIGNING_KEY_FINGERPRINT |
+    sudo tee /etc/zero-circle/release-signing.gpg \
+    >/dev/null
+
+sudo chmod 644 \
+    /etc/zero-circle/release-signing.gpg
