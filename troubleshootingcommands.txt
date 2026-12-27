@@ -1,0 +1,23 @@
+# Apache version
+apache2 -v
+
+# OpenSSL version
+openssl version
+
+# Loaded Apache modules
+sudo apache2ctl -M
+
+# Configuration errors
+sudo apache2ctl configtest
+
+# Virtual host configuration
+sudo apache2ctl -S
+
+# Certificate availability
+sudo ls -l /etc/letsencrypt/live/
+
+# Listening ports
+sudo ss -tlnp
+
+# Apache service errors
+sudo journalctl -u apache2 -n 100 --no-pager
