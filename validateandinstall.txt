@@ -1,0 +1,8 @@
+sudo mkdir -p /var/www/zerocircle
+
+sudo cp zero-circle-tls.conf \
+    /etc/apache2/sites-available/zero-circle-tls.conf
+
+sudo a2ensite zero-circle-tls.conf
+
+sudo apache2ctl configtest
