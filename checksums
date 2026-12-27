@@ -6,3 +6,8 @@ File: recovery-lock-v1.0.18.sh
 
 File: test-lock-v1.0.18.sh
 167218d2fe34d21f05cf467cb51ea8b4386fbe193c780de4cdd2619cc7e0c8c6
+
+verify independently linux
+echo "a8bcb1232d85623fec4d0d733f62dd61b7ae239096a910ff1b680a2f938e921a  zero-circle-security-v1.0.18.zip" | sha256sum -c
+
+unzip -t zero-circle-security-v1.0.18.zip
