@@ -1,0 +1,6 @@
+gpgv \
+    --keyring /etc/zero-circle/release-signing.gpg \
+    SHA256SUMS.sig \
+    SHA256SUMS
+
+sha256sum --check --strict SHA256SUMS
