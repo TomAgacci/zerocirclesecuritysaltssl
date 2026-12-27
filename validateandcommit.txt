@@ -1,0 +1,20 @@
+# Check Bash syntax.
+bash -n install.sh
+
+# Optional static analysis.
+shellcheck install.sh
+
+# Set executable permissions.
+chmod +x install.sh
+
+# Install.
+sudo ./install.sh
+
+# Verify Apache.
+sudo apache2ctl configtest
+sudo systemctl status apache2
+
+# Commit.
+git add install.sh
+git commit -m "Fix Zero Circle installer v1.0.2"
+git push
