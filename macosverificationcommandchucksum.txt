@@ -1,0 +1,7 @@
+macOS verification command
+shasum -a 256 -c SHA256SUMS-macOS-v1.0.18.txt
+
+expectedoutput
+zero-circle-security-v1.0.18.zip: OK
+recovery-lock-v1.0.18.sh: OK
+test-lock-v1.0.18.sh: OK
