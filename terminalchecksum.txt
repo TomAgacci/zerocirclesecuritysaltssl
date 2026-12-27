@@ -1,0 +1,20 @@
+run in terminal
+sha256sum --check --strict SHA256SUMS-v1.0.18.txt
+
+Verify checksums and ZIP integrity
+shasum -a 256 -c SHA256SUMS-v1.0.18.txt && \
+unzip -t zero-circle-security-v1.0.18.zip
+
+linux and mac
+case "$(uname -s)" in
+    Linux)
+        sha256sum --check --strict SHA256SUMS-v1.0.18.txt
+        ;;
+    Darwin)
+        shasum -a 256 -c SHA256SUMS-v1.0.18.txt
+        ;;
+    *)
+        echo "Unsupported operat*ng system."
+        exit 1
+       *;;
+esac
