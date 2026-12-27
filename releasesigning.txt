@@ -1,0 +1,11 @@
+sha256sum \
+    install.sh \
+    install-dependencies.sh \
+    zero-circle-tls.conf \
+    > SHA256SUMS
+
+gpg \
+    --armor \
+    --detach-sign \
+    --output SHA256SUMS.sig \
+    SHA256SUMS
