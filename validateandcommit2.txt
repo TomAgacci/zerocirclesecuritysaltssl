@@ -1,0 +1,13 @@
+bash -n install.sh
+shellcheck install.sh
+
+chmod +x install.sh
+
+git add install.sh CHANGELOG.md
+
+git commit -m "Fix Zero Circle Security installer v1.0.4"
+
+git tag -a v1.0.4 -m "Zero Circle Security v1.0.4"
+
+git push
+git push origin v1.0.4
