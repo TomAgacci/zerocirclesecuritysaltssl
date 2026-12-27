@@ -1,0 +1,12 @@
+git init
+
+chmod +x install.sh
+chmod +x generate-password.sh
+chmod +x generate-salt.py
+chmod +x test-tls.sh
+
+git add .
+
+git commit -m "Zero Circle Security Framework v1.0.0"
+
+git branch -M main
